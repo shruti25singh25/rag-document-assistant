@@ -1,0 +1,267 @@
+[
+  {
+    "strategy": "fixed",
+    "chunk_size_words": 45,
+    "overlap_words": 10,
+    "threshold": 0.16,
+    "retriever": "tfidf",
+    "cases": 12,
+    "top1_source_accuracy": 1.0,
+    "source_hit_at_3": 1.0,
+    "unanswerable_rejection_rate": 1.0,
+    "limitations": "Tiny synthetic author-written smoke set; source-level relevance only. No held-out benchmark, no generated-answer faithfulness evaluation.",
+    "details": [
+      {
+        "question": "What is the refund window?",
+        "expected_source": "refunds.md",
+        "retrieved_sources": [
+          "refunds.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "Are digital downloads refundable?",
+        "expected_source": "refunds.md",
+        "retrieved_sources": [
+          "refunds.md",
+          "refunds.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "How long does express shipping take?",
+        "expected_source": "shipping.md",
+        "retrieved_sources": [
+          "shipping.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "Where are tracking details sent?",
+        "expected_source": "shipping.md",
+        "retrieved_sources": [
+          "shipping.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "What does the warranty cover?",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "Does warranty cover accidental damage?",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "How do I reset my password?",
+        "expected_source": "account.md",
+        "retrieved_sources": [
+          "account.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "When does a password reset link expire?",
+        "expected_source": "account.md",
+        "retrieved_sources": [
+          "account.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "When is human support available?",
+        "expected_source": "support.md",
+        "retrieved_sources": [
+          "support.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "Who handles disputed payments?",
+        "expected_source": "support.md",
+        "retrieved_sources": [
+          "support.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "Who discovered Neptune?",
+        "expected_source": null,
+        "retrieved_sources": [],
+        "top1_correct": null,
+        "hit_at_3": null,
+        "correct_refusal": true
+      },
+      {
+        "question": "Explain photosynthesis in oak trees",
+        "expected_source": null,
+        "retrieved_sources": [],
+        "top1_correct": null,
+        "hit_at_3": null,
+        "correct_refusal": true
+      }
+    ]
+  },
+  {
+    "strategy": "paragraph",
+    "chunk_size_words": 45,
+    "overlap_words": 10,
+    "threshold": 0.16,
+    "retriever": "tfidf",
+    "cases": 12,
+    "top1_source_accuracy": 1.0,
+    "source_hit_at_3": 1.0,
+    "unanswerable_rejection_rate": 1.0,
+    "limitations": "Tiny synthetic author-written smoke set; source-level relevance only. No held-out benchmark, no generated-answer faithfulness evaluation.",
+    "details": [
+      {
+        "question": "What is the refund window?",
+        "expected_source": "refunds.md",
+        "retrieved_sources": [
+          "refunds.md",
+          "refunds.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "Are digital downloads refundable?",
+        "expected_source": "refunds.md",
+        "retrieved_sources": [
+          "refunds.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "How long does express shipping take?",
+        "expected_source": "shipping.md",
+        "retrieved_sources": [
+          "shipping.md",
+          "shipping.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "Where are tracking details sent?",
+        "expected_source": "shipping.md",
+        "retrieved_sources": [
+          "shipping.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "What does the warranty cover?",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "warranty.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "Does warranty cover accidental damage?",
+        "expected_source": "warranty.md",
+        "retrieved_sources": [
+          "warranty.md",
+          "warranty.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "How do I reset my password?",
+        "expected_source": "account.md",
+        "retrieved_sources": [
+          "account.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "When does a password reset link expire?",
+        "expected_source": "account.md",
+        "retrieved_sources": [
+          "account.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "When is human support available?",
+        "expected_source": "support.md",
+        "retrieved_sources": [
+          "support.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "Who handles disputed payments?",
+        "expected_source": "support.md",
+        "retrieved_sources": [
+          "support.md"
+        ],
+        "top1_correct": true,
+        "hit_at_3": true,
+        "correct_refusal": null
+      },
+      {
+        "question": "Who discovered Neptune?",
+        "expected_source": null,
+        "retrieved_sources": [],
+        "top1_correct": null,
+        "hit_at_3": null,
+        "correct_refusal": true
+      },
+      {
+        "question": "Explain photosynthesis in oak trees",
+        "expected_source": null,
+        "retrieved_sources": [],
+        "top1_correct": null,
+        "hit_at_3": null,
+        "correct_refusal": true
+      }
+    ]
+  }
+]
